@@ -1389,6 +1389,16 @@ export const plugins: PluginInfoBase[] = [
     tags: ['visualization'],
   },
   {
+    repo: 'stevepowell99/causalmap-zotero',
+    releases: [
+      {
+        targetZoteroVersion: '7',
+        tagName: 'latest',
+      },
+    ],
+    tags: ['integration', 'visualization'],
+  },
+  {
     repo: 'swcxito/zotero-ai-bar',
     releases: [
       {
